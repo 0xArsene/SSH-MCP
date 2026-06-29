@@ -1,0 +1,10 @@
+[project]
+name = "linux-ssh-mcp"
+version = "0.1.0"
+description = "Linux SSH MCP server using Python PTY"
+dependencies = [
+    "mcp>=0.1.0",
+]
+
+[dependency-groups]
+dev = []
